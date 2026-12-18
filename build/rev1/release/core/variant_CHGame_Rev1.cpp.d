@@ -1,0 +1,35 @@
+/Users/simonholmes/projects/TunnelWinder_CH/build/rev1/release/core/variant_CHGame_Rev1.cpp.o: \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/variants/CH32X035/CHGame_Rev1/variant_CHGame_Rev1.cpp \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/cores/arduino/pins_arduino.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/cores/arduino/variant.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/variants/CH32X035/CHGame_Rev1/variant_CHGame_Rev1.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/cores/arduino/ch32/PinNames.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/cores/arduino/ch32/PinNamesTypes.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/cores/arduino/ch32/PortNames.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/cores/arduino/ch32/ch32_def.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Core/core_riscv.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/USER/system_ch32x035.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/USER/ch32x035_conf.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_adc.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_awu.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_dbgmcu.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_dma.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_exti.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_flash.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_gpio.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_i2c.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_iwdg.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_pwr.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_rcc.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_spi.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_tim.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_usart.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_wwdg.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/USER/ch32x035_it.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Debug/debug.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/system/CH32X035/SRC/Peripheral/inc/ch32x035_misc.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/variants/CH32X035/CHGame_Rev1/PinNamesVar.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/cores/arduino/pins_arduino_analog.h \
+ /Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/cores/arduino/pins_arduino_digital.h

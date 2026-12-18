@@ -1,0 +1,17 @@
+#line 1 "/Users/simonholmes/projects/TunnelWinder_CH/chgame.json"
+{
+  "id": "tunnelwinder",
+  "title": "TUNNEL WINDER",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Speed down a twisting time-vortex tunnel. Ride up the walls, loop over the top, blast mines and drones and climb past the gates - but slow down on the ceiling and you'll fall.",
+  "genre": "Racer",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "LEFT / RIGHT", "action": "Ride up the walls"},
+    {"control": "UP / DOWN", "action": "Throttle / brake"},
+    {"control": "B", "action": "Fire (title: sound on / off)"},
+    {"control": "A", "action": "Boost (title: start)"},
+    {"control": "START", "action": "Hold 3 s: back to the game menu"}
+  ]
+}

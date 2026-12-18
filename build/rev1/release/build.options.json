@@ -1,0 +1,11 @@
+{
+  "additionalFiles": "../../..,../../..,../../..,../..,../../../..,../../../..,../../../..,../../../..,../../../..,../../../..,../../../..,../../../..,../../../..,../../../..,../../../..,../../../../..,../../../../..,../../..,../../..,../../..,../../..,../../..,../../..,../../..,../../..,../../..,../../..,../../../..,../../../..",
+  "builtInToolsFolders": "",
+  "compiler.optimization_flags": "",
+  "customBuildProperties": "",
+  "fqbn": "CHGame:ch32v:rev1:opt=oslto,rtlib=nano,periph=game,usb=uploadonly",
+  "hardwareFolders": "/Users/simonholmes/Library/Arduino15/packages",
+  "otherLibrariesFolders": "/Users/simonholmes/Documents/Arduino/libraries",
+  "runtime.ide.version": "10607",
+  "sketchLocation": "/Users/simonholmes/projects/TunnelWinder_CH"
+}

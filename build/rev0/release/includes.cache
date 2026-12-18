@@ -1,0 +1,112 @@
+[
+  {
+    "Sourcefile": null,
+    "Include": "",
+    "Includepath": "/Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/cores/arduino"
+  },
+  {
+    "Sourcefile": null,
+    "Include": "",
+    "Includepath": "/Users/simonholmes/Library/Arduino15/packages/CHGame/hardware/ch32v/0.4.1/variants/CH32X035/CHGame_Rev0"
+  },
+  {
+    "Sourcefile": "/Users/simonholmes/projects/TunnelWinder_CH/build/rev0/release/sketch/TunnelWinder_CH.ino.cpp",
+    "Include": "CHGame.h",
+    "Includepath": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGame/src"
+  },
+  {
+    "Sourcefile": "/Users/simonholmes/projects/TunnelWinder_CH/build/rev0/release/sketch/TunnelWinder_CH.ino.cpp",
+    "Include": "CHGfx.h",
+    "Includepath": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGfx/src"
+  },
+  {
+    "Sourcefile": "/Users/simonholmes/projects/TunnelWinder_CH/build/rev0/release/sketch/TunnelWinder_CH.ino.cpp",
+    "Include": "FixedPoints.h",
+    "Includepath": "/Users/simonholmes/Documents/Arduino/libraries/FixedPoints/src"
+  },
+  {
+    "Sourcefile": "/Users/simonholmes/projects/TunnelWinder_CH/build/rev0/release/sketch/TunnelWinder_CH.ino.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/Users/simonholmes/projects/TunnelWinder_CH/build/rev0/release/sketch/src/images/Images.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGame/src/chgame/Audio.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGame/src/chgame/Debug.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGame/src/chgame/Draw.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGame/src/chgame/Ease.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGame/src/chgame/Fmt.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGame/src/chgame/Input.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGame/src/chgame/Mask.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGame/src/chgame/Palette.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGame/src/chgame/Save.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGame/src/chgame/Shake.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGfx/src/CHGfx.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGfx/src/CHGfx_draw.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGfx/src/CHGfx_extras.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGfx/src/CHGfx_palette.cpp",
+    "Include": "",
+    "Includepath": null
+  },
+  {
+    "Sourcefile": "/private/tmp/claude-501/s/040464593189/scratchpad/CHGame/platform/board/arduino/CHGame/libraries/CHGfx/src/CHGfx_textfx.cpp",
+    "Include": "",
+    "Includepath": null
+  }
+]

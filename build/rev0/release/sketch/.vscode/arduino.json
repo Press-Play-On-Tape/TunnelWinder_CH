@@ -1,0 +1,7 @@
+#line 1 "/Users/simonholmes/projects/TunnelWinder_CH/.vscode/arduino.json"
+{
+    "configuration": "opt=oslto,rtlib=nano,periph=game,usb=uploadonly",
+    "board": "CHGame:ch32v:rev1",
+    "sketch": "TunnelWinder_CH.ino",
+    "output": "build"
+}

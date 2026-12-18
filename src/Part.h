@@ -1,0 +1,11 @@
+#pragma once
+
+#include <stdint.h>
+#include "Types.h"
+
+// Explosion / spark particle
+struct Part {
+	Point pos; // 1/16 pixel
+	int8_t vx, vy;
+	uint8_t life;
+};
